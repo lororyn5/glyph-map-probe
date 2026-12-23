@@ -1,0 +1,1 @@
+Reads a source map file path for font subset bundles and prints line-buffered key=value lookup pairs for glyph build origins.

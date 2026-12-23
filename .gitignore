@@ -1,0 +1,10 @@
+# glyph-map-probe (lororyn5) local ignores
+node_modules/
+dist/
+.DS_Store
+.idea/
+.env.local
+tmp/
+*.bak
+*.swo
+.cache/
